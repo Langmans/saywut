@@ -15,16 +15,16 @@
     "vue": "3.5.47"
   },
   "devDependencies": {
-    "@tauri-apps/cli": "2.13.0",
-    "@types/node": "26.6.11",
-    "@vitejs/plugin-vue": "6.1.1",
+    "@tauri-apps/cli": "2.13.1",
+    "@types/node": "26.6.12",
+    "@vitejs/plugin-vue": "6.1.2",
     "@vitest/coverage-v8": "5.1.2",
     "@vue/test-utils": "2.6.0",
     "@vue/tsconfig": "0.9.1",
     "happy-dom": "21.0.4",
     "typescript": "6.0.3",
-    "vite": "8.4.1",
+    "vite": "8.4.4",
     "vitest": "5.1.2",
-    "vue-tsc": "3.3.14"
+    "vue-tsc": "3.4.3"
   }
 }
